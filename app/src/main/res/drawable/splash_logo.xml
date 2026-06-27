@@ -1,0 +1,14 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/white" />
+    <item>
+        <inset
+            android:insetLeft="8dp"
+            android:insetRight="8dp"
+            android:insetTop="8dp"
+            android:insetBottom="8dp">
+            <bitmap
+                android:src="@drawable/app_logo"
+                android:gravity="center" />
+        </inset>
+    </item>
+</layer-list>
